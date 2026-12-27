@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Stark Client">
+      <UniqueIdentifier>{2a95123d-8afc-464a-a144-bc5e1b4bd259}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Stark Client\Public">
+      <UniqueIdentifier>{12ccf323-ec61-43fd-9ca5-b42017765603}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Stark Client\Private">
+      <UniqueIdentifier>{bf8a8013-2503-4be0-ab66-20ff33e3ec13}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="pch.h">
+      <Filter>Stark Client\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="Stark Client\Public\FortPlaylistAthena.h">
+      <Filter>Stark Client\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="Stark Client\Public\FortPlayerControllerAthena.h">
+      <Filter>Stark Client\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="Stark Client\Public\Client.h">
+      <Filter>Stark Client\Public</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="pch.cpp">
+      <Filter>Stark Client\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="Stark Client\Private\dllmain.cpp">
+      <Filter>Stark Client\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="Stark Client\Private\Client.cpp">
+      <Filter>Stark Client\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="Stark Client\Private\hde64.cpp">
+      <Filter>Stark Client\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="Stark Client\Private\Hooking.cpp">
+      <Filter>Stark Client\Private</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Stark Client.rc" />
+  </ItemGroup>
+  <ItemGroup>
+
+
+
+</ItemGroup>
+</Project>
